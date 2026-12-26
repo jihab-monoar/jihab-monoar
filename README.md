@@ -46,18 +46,18 @@ Currently, I serve as a **Guest Teacher** at **Chattogram Govt. Polytechnic Inst
   <img src="https://img.shields.io/badge/MTCNA_Certified-008080?style=flat-square&logo=mikrotik&logoColor=white" alt="MTCNA" />
   <img src="https://img.shields.io/badge/MTCRE_Certified-005B96?style=flat-square&logo=mikrotik&logoColor=white" alt="MTCRE" />
   <img src="https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?style=flat-square&logo=cisco&logoColor=white" alt="Packet Tracer" />
-  <img src="https://img.shields.io/badge/Routing_%26_Switching-007ACC?style=flat-square&logoColor=white" alt="Routing & Switching" />
-  <img src="https://img.shields.io/badge/IP_Subnetting_%26_VLSM-0284C7?style=flat-square&logoColor=white" alt="Subnetting" />
-  <img src="https://img.shields.io/badge/VLAN_%26_Trunking-0369A1?style=flat-square&logoColor=white" alt="VLANs" />
+  <img src="https://img.shields.io/badge/Routing_%26_Switching-007ACC?style=flat-square&logo=white" alt="Routing & Switching" />
+  <img src="https://img.shields.io/badge/IP_Subnetting_%26_VLSM-0284C7?style=flat-square&logo=white" alt="Subnetting" />
+  <img src="https://img.shields.io/badge/VLAN_%26_Trunking-0369A1?style=flat-square&logo=white" alt="VLANs" />
 </p>
 
 #### 💻 IT Support & Hardware Engineering
 <p>
-  <img src="https://img.shields.io/badge/Hardware_Diagnostics-2563EB?style=flat-square&logoColor=white" alt="Hardware Diagnostics" />
-  <img src="https://img.shields.io/badge/Laptop_%26_Desktop_Repair-1D4ED8?style=flat-square&logoColor=white" alt="Laptop Repair" />
-  <img src="https://img.shields.io/badge/Level_2_%26_3_Troubleshooting-1E40AF?style=flat-square&logoColor=white" alt="L2 & L3 Troubleshooting" />
-  <img src="https://img.shields.io/badge/System_Maintenance-3B82F6?style=flat-square&logoColor=white" alt="System Maintenance" />
-  <img src="https://img.shields.io/badge/Component_Replacement-60A5FA?style=flat-square&logoColor=white" alt="Component Replacement" />
+  <img src="https://img.shields.io/badge/Hardware_Diagnostics-2563EB?style=flat-square&logo=white" alt="Hardware Diagnostics" />
+  <img src="https://img.shields.io/badge/Laptop_%26_Desktop_Repair-1D4ED8?style=flat-square&logo=white" alt="Laptop Repair" />
+  <img src="https://img.shields.io/badge/Level_2_%26_3_Troubleshooting-1E40AF?style=flat-square&logo=white" alt="L2 & L3 Troubleshooting" />
+  <img src="https://img.shields.io/badge/System_Maintenance-3B82F6?style=flat-square&logo=white" alt="System Maintenance" />
+  <img src="https://img.shields.io/badge/Component_Replacement-60A5FA?style=flat-square&logo=white" alt="Component Replacement" />
 </p>
 
 #### ⚙️ Systems, ERP & Tools
@@ -98,14 +98,27 @@ Currently, I serve as a **Guest Teacher** at **Chattogram Govt. Polytechnic Inst
 
 ---
 
-### 📜 Certifications & Education
+### 🎓 Education
 
-* 🎓 **Diploma in Computer Science & Technology** — Chattogram Polytechnic Institute *(2022 – 2026)* | **CGPA: 3.62 / 4.00**
+* 🎓 **Diploma in Computer Science & Technology**  
+  **Chattogram Polytechnic Institute** | *(2022 – 2026)*  
+  **CGPA:** 3.62 / 4.00
+
+* 🏫 **Secondary School Certificate (Science)**  
+  **Haji Mohammad Mohsin Government High School**, Chattogram | *(Jan 2015 – Nov 2021)*  
+  **Grade:** 4.67 / 5.00
+
+---
+
+### 📜 Certifications & Licenses
+
+* 🛡️ **Cisco CCNA 200-301: The Complete Guide to Getting Certified** — Coursera (Packt) *(Issued: Dec 2026)*
 * 🌐 **MikroTik Certified Network Associate (MTCNA)** — MikroTik *(ID: 2611NA9285 | Issued: Nov 2026)*
 * 🌐 **MikroTik Certified Routing Engineer (MTCRE)** — MikroTik *(ID: 2611RE9316 | Issued: Nov 2026)*
-* 🛡️ **Cisco CCNA 200-301: The Complete Guide to Getting Certified** — Packt via Coursera
-* 🤖 **Prompt Engineering Mastery & Essential Canva** — Udemy *(2025)*
-* 📊 **Microsoft Office Mastery & Google Cloud Productivity** — Udemy *(2025)*
+* 🤖 **Prompt Engineering Mastery** — Udemy
+* 🎨 **Essential Canva for Graphics Design** — Udemy *(2025)*
+* 📊 **Microsoft Office Mastery** — Udemy *(2025)*
+* ☁️ **Google Cloud Productivity (Docs, Sheets, Slides)** — Udemy *(2025)*
 
 ---
 
@@ -139,3 +152,4 @@ I am always keen to collaborate on networking projects, lab simulations, IT infr
 <p align="center">
   <sub>⚡ Designed with passion for Networking, IT Support, and Education • © 2026 Muhammad Jihab Monoar</sub>
 </p>
+
