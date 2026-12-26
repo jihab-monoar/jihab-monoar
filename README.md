@@ -6,7 +6,7 @@
 <!-- TYPING ANIMATION INTRODUCTION -->
 <p align="center">
   <a href="https://github.com/jihab-monoar">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Hi%2C+I'm+Muhammad+Jihab+Monoar+%F0%9F%91%8B;Network+Engineer+%26+IT+Support+Specialist+%F0%9F%8C%90;MTCNA+%7C+MTCRE+Certified+Network+Professional+%F0%9F%9B%A3%EF%B8%8F;Guest+Instructor+at+Chittagong+Govt.+Polytechnic+Institute+%F0%9F%8E%93;Passionate+about+Routing%2C+Switching+%26+Infrastructure+%E2%9A%A1" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=3500&pause=1000&color=38BDF8&center=true&vCenter=true&width=800&lines=Hi%2C+I'm+Muhammad+Jihab+Monoar+%F0%9F%91%8B;Network+Engineer+%26+IT+Support+Specialist+%F0%9F%8C%90;MTCNA+%7C+MTCRE+Certified+Network+Professional+%F0%9F%9B%A3%EF%B8%8F;Guest+Instructor+at+Chittagong+Govt.+Polytechnic+Institute+%F0%9F%8E%93;Passionate+in+IT+Support%2C+Network+Engineering%2C+SysAdmin+%26+Infrastructure+%E2%9A%A1" alt="Typing SVG" />
   </a>
 </p>
 
@@ -84,7 +84,7 @@ Currently, I serve as a **Guest Instructor** at **Chittagong Government Polytech
 * Guiding student lab exercises on operating systems, system maintenance, and basic networking configurations.
 
 #### ⚙️ **Executive IT & Technical Specialist**
-**1000FiX Services Ltd.** | *Dec 2025 – Aug 2026*
+**1000FiX Services Ltd.** | *Dec 2026 – Aug 2026*
 * Managed daily technical and service operations at a regional sub-branch.
 * Provided front-line customer and dealer technical support for Dell, HP, Lenovo, and Acer hardware.
 * Managed end-to-end repair lifecycle, service tickets, inventory, and internal transfers using **Odoo ERP**.
@@ -118,27 +118,6 @@ Currently working through advanced network topologies and routing configurations
 
 ---
 
-### 📊 GitHub & Activity Insights
-
-<div align="center">
-  <table border="0">
-    <tr>
-      <td>
-        <img src="https://github-readme-stats.vercel.app/api?username=jihab-monoar&show_icons=true&theme=tokyonight&count_private=true&hide_border=false" alt="GitHub Stats" width="400" />
-      </td>
-      <td>
-        <img src="https://github-readme-streak-stats.herokuapp.com/?user=jihab-monoar&theme=tokyonight&hide_border=false" alt="GitHub Streak" width="380" />
-      </td>
-    </tr>
-  </table>
-  
-  <p align="center">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jihab-monoar&layout=compact&theme=tokyonight&hide_border=false" alt="Top Languages" width="400" />
-  </p>
-</div>
-
----
-
 ### 🤝 Let's Connect!
 
 I am always keen to collaborate on networking projects, lab simulations, IT infrastructure, or technical training initiatives. Feel free to reach out!
@@ -149,7 +128,7 @@ I am always keen to collaborate on networking projects, lab simulations, IT infr
   </a>
   &nbsp;&nbsp;&nbsp;&nbsp;
   <a href="mailto:muhammadjihabmonoar@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   &nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://github.com/jihab-monoar">
@@ -160,3 +139,4 @@ I am always keen to collaborate on networking projects, lab simulations, IT infr
 <p align="center">
   <sub>⚡ Designed with passion for Networking, IT Support, and Education • © 2026 Muhammad Jihab Monoar</sub>
 </p>
+
