@@ -6,7 +6,7 @@
 <!-- TYPING ANIMATION INTRODUCTION -->
 <p align="center">
   <a href="https://github.com/jihab-monoar">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=3500&pause=1000&color=38BDF8&center=true&vCenter=true&width=800&lines=Hi%2C+I'm+Muhammad+Jihab+Monoar+%F0%9F%91%8B;Network+Engineer+%26+IT+Support+Specialist+%F0%9F%8C%90;MTCNA+%7C+MTCRE+Certified+Network+Professional+%F0%9F%9B%A3%EF%B8%8F;Guest+Instructor+at+Chittagong+Govt.+Polytechnic+Institute+%F0%9F%8E%93;Passionate+in+IT+Support%2C+Network+Engineering%2C+SysAdmin+%26+Infrastructure+%E2%9A%A1" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&duration=3500&pause=1000&color=38BDF8&center=true&vCenter=true&width=900&lines=Hi%2C+I'm+Muhammad+Jihab+Monoar+%F0%9F%91%8B;Network+Engineer+%26+IT+Support+Specialist+%F0%9F%8C%90;MTCNA+%7C+MTCRE+Certified+Network+Professional+%F0%9F%9B%A3%EF%B8%8F;Guest+Teacher+at+Chattogram+Govt.+Polytechnic+Institute+%F0%9F%8E%93;Passionate+in+IT+Support%2C+Network+Engineering%2C+SysAdmin+%26+Infrastructure+%E2%9A%A1" alt="Typing SVG" />
   </a>
 </p>
 
@@ -28,7 +28,7 @@
 
 I am a certified **Networking and IT Support Professional** with a **Diploma in Computer Science & Technology** from **Chattogram Polytechnic Institute** (CGPA: 3.62/4.00). I combine practical experience in enterprise IT support, hardware diagnostics, and ERP service workflows with a strong foundation in routing, switching, and network operations. 
 
-Currently, I serve as a **Guest Instructor** at **Chittagong Government Polytechnic Institute**, teaching diploma-level students practical IT support and network troubleshooting.
+Currently, I serve as a **Guest Teacher** at **Chattogram Govt. Polytechnic Institute**, teaching diploma-level students practical IT support and network troubleshooting.
 
 * 🌐 **Current Focus:** Enterprise Routing & Switching, Network Administration, and preparing for the upcoming Cisco CCNA exam blueprint.
 * 🛠️ **Hands-on Expertise:** MikroTik RouterOS (MTCNA, MTCRE), Routing & Switching, VLANs, Hardware Diagnostics, ERP Service Workflows (Odoo), and Systems Support.
@@ -46,18 +46,18 @@ Currently, I serve as a **Guest Instructor** at **Chittagong Government Polytech
   <img src="https://img.shields.io/badge/MTCNA_Certified-008080?style=flat-square&logo=mikrotik&logoColor=white" alt="MTCNA" />
   <img src="https://img.shields.io/badge/MTCRE_Certified-005B96?style=flat-square&logo=mikrotik&logoColor=white" alt="MTCRE" />
   <img src="https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?style=flat-square&logo=cisco&logoColor=white" alt="Packet Tracer" />
-  <img src="https://img.shields.io/badge/Routing_%26_Switching-007ACC?style=flat-square" alt="Routing & Switching" />
-  <img src="https://img.shields.io/badge/IP_Subnetting_%26_VLSM-0284C7?style=flat-square" alt="Subnetting" />
-  <img src="https://img.shields.io/badge/VLAN_%26_Trunking-0369A1?style=flat-square" alt="VLANs" />
+  <img src="https://img.shields.io/badge/Routing_%26_Switching-007ACC?style=flat-square&logoColor=white" alt="Routing & Switching" />
+  <img src="https://img.shields.io/badge/IP_Subnetting_%26_VLSM-0284C7?style=flat-square&logoColor=white" alt="Subnetting" />
+  <img src="https://img.shields.io/badge/VLAN_%26_Trunking-0369A1?style=flat-square&logoColor=white" alt="VLANs" />
 </p>
 
 #### 💻 IT Support & Hardware Engineering
 <p>
-  <img src="https://img.shields.io/badge/Hardware_Diagnostics-2563EB?style=flat-square" alt="Hardware Diagnostics" />
-  <img src="https://img.shields.io/badge/Laptop_%26_Desktop_Repair-1D4ED8?style=flat-square" alt="Laptop Repair" />
-  <img src="https://img.shields.io/badge/Level_2_%26_3_Troubleshooting-1E40AF?style=flat-square" alt="L2 & L3 Troubleshooting" />
-  <img src="https://img.shields.io/badge/System_Maintenance-3B82F6?style=flat-square" alt="System Maintenance" />
-  <img src="https://img.shields.io/badge/Component_Replacement-60A5FA?style=flat-square" alt="Component Replacement" />
+  <img src="https://img.shields.io/badge/Hardware_Diagnostics-2563EB?style=flat-square&logoColor=white" alt="Hardware Diagnostics" />
+  <img src="https://img.shields.io/badge/Laptop_%26_Desktop_Repair-1D4ED8?style=flat-square&logoColor=white" alt="Laptop Repair" />
+  <img src="https://img.shields.io/badge/Level_2_%26_3_Troubleshooting-1E40AF?style=flat-square&logoColor=white" alt="L2 & L3 Troubleshooting" />
+  <img src="https://img.shields.io/badge/System_Maintenance-3B82F6?style=flat-square&logoColor=white" alt="System Maintenance" />
+  <img src="https://img.shields.io/badge/Component_Replacement-60A5FA?style=flat-square&logoColor=white" alt="Component Replacement" />
 </p>
 
 #### ⚙️ Systems, ERP & Tools
@@ -65,7 +65,7 @@ Currently, I serve as a **Guest Instructor** at **Chittagong Government Polytech
   <img src="https://img.shields.io/badge/Odoo_ERP-714B67?style=flat-square&logo=odoo&logoColor=white" alt="Odoo ERP" />
   <img src="https://img.shields.io/badge/VMware_Workstation-60BEF5?style=flat-square&logo=vmware&logoColor=white" alt="VMware" />
   <img src="https://img.shields.io/badge/AnyDesk-EF4444?style=flat-square&logo=anydesk&logoColor=white" alt="AnyDesk" />
-  <img src="https://img.shields.io/badge/UltraViewer-0A84FF?style=flat-square" alt="UltraViewer" />
+  <img src="https://img.shields.io/badge/UltraViewer-0A84FF?style=flat-square&logo=ultraviewer" alt="UltraViewer" />
   <img src="https://img.shields.io/badge/Microsoft_Office-D83B01?style=flat-square&logo=microsoft-office&logoColor=white" alt="Office" />
   <img src="https://img.shields.io/badge/Google_Workspace-4285F4?style=flat-square&logo=google&logoColor=white" alt="Google Workspace" />
   <img src="https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white" alt="Canva" />
@@ -78,13 +78,13 @@ Currently, I serve as a **Guest Instructor** at **Chittagong Government Polytech
 ### 💼 Professional Experience
 
 #### 🎓 **Guest Teacher (Contract, Part-Time)**
-**Chittagong Government Polytechnic Institute** | *Nov 2026 – Present*
+**Chattogram Govt. Polytechnic Institute** | *Nov 2026 – Present*
 * Delivering hands-on IT support instruction and practical technical training to diploma-level computer technology students.
 * Developing structured laboratory practicals, troubleshooting guides, and real-world network scenario walkthroughs.
 * Guiding student lab exercises on operating systems, system maintenance, and basic networking configurations.
 
 #### ⚙️ **Executive IT & Technical Specialist**
-**1000FiX Services Ltd.** | *Dec 2026 – Aug 2026*
+**1000FiX Services Ltd.** | *Dec 2025 – Aug 2026*
 * Managed daily technical and service operations at a regional sub-branch.
 * Provided front-line customer and dealer technical support for Dell, HP, Lenovo, and Acer hardware.
 * Managed end-to-end repair lifecycle, service tickets, inventory, and internal transfers using **Odoo ERP**.
@@ -139,4 +139,3 @@ I am always keen to collaborate on networking projects, lab simulations, IT infr
 <p align="center">
   <sub>⚡ Designed with passion for Networking, IT Support, and Education • © 2026 Muhammad Jihab Monoar</sub>
 </p>
-
