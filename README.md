@@ -5,9 +5,7 @@
 
 <!-- TYPING ANIMATION INTRODUCTION -->
 <p align="center">
-  <a href="https://github.com/jihab-monoar">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&duration=3500&pause=1000&color=38BDF8&center=true&vCenter=true&width=900&lines=Hi%2C+I'm+Muhammad+Jihab+Monoar+%F0%9F%91%8B;People+call+me+Jihab+or+Monoar+%F0%9F%98%8A;Network+Engineer+%26+IT+Support+Specialist+%F0%9F%8C%90;MTCNA+%7C+MTCRE+Certified+Professional+%F0%9F%9B%A3%EF%B8%8F;Guest+Teacher+at+Chattogram+Govt.+Polytechnic+Institute+%F0%9F%8E%93;Passionate+in+IT+Support%2C+Network+Engineering%2C+SysAdmin+%26+Infrastructure+%E2%9A%A1" alt="Typing SVG" />
-  </a>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=20&duration=3500&pause=1000&color=0084FF&center=true&vCenter=true&width=950&lines=Hi%2C+I'm+Muhammad+Jihab+Monoar+%F0%9F%91%8B;People+call+me+Jihab+or+Monoar+%F0%9F%98%8A;Network+Engineer+%26+IT+Support+Specialist+%F0%9F%8C%90;MTCNA+%7C+MTCRE+Certified+Professional+%F0%9F%9B%A3%EF%B8%8F;Guest+Teacher+at+Chattogram+Govt.+Polytechnic+Institute+%F0%9F%8E%93;Passionate+in+IT+Support%2C+Network+Engineering%2C+SysAdmin+%26+Infrastructure+%E2%9A%A1" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -16,9 +14,6 @@
   </a>
   <a href="mailto:muhammadjihabmonoar@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://github.com/jihab-monoar">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
 </p>
 
@@ -142,10 +137,6 @@ I am always keen to collaborate on networking projects, lab simulations, IT infr
   &nbsp;&nbsp;&nbsp;&nbsp;
   <a href="mailto:muhammadjihabmonoar@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/jihab-monoar">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Portfolio" />
   </a>
 </p>
 
