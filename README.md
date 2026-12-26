@@ -1,6 +1,6 @@
 <!-- HEADER BANNER -->
 <p align="center">
-  <img src="linkedin-banner.jpg" alt="Muhammad Jihab Monoar - Network Engineer & IT Support Specialist Banner" width="100%" />
+  <img src="profile-banner.gif" alt="Muhammad Jihab Monoar - Network Engineer & IT Support Specialist Banner" width="100%" />
 </p>
 
 <!-- TYPING ANIMATION INTRODUCTION -->
